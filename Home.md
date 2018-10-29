@@ -8,6 +8,8 @@
 (also [here](https://github.com/tomPolesovsky/car-park/blob/master/usecase.PNG))
 
 ### See the Class Diagram:
+[[https://github.com/tomPolesovsky/car-park/blob/master/Class%20Diagram%20for%20Car%20Park.png|alt=Class Diagram picture]]
+(also [here](https://github.com/tomPolesovsky/car-park/blob/master/Class%20Diagram%20for%20Car%20Park.png))
 
 ### Collaborators:
 Polešovský, T.; Applová, J.; Svoreň, O.
