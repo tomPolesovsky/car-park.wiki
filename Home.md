@@ -1,4 +1,4 @@
 ## Welcome to the car-park wiki!
 
 See the USE Case Diagram:
-![USE Case Diagram picture](https://drive.google.com/file/d/1gLI8tVyacBpxQ3xMXBTxibE_tZ2xz9Vn/view?usp=sharing)
+[[https://github.com/tomPolesovsky/car-park/blob/master/usecase.PNG|alt=USE Case Diagram picture]]
